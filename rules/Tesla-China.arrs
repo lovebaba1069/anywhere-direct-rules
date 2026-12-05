@@ -1,0 +1,10 @@
+name = Tesla 中国
+routing = 1
+
+# Mainland Tesla endpoints, including auth.tesla.cn and *.vn.cloud.tesla.cn.
+# No global Tesla domains, shared CDN domains, or fixed IP addresses.
+# CN aliases: v2fly/domain-list-community, data/tesla (@cn).
+2, tesla.cn
+2, tesla.com.cn
+2, teslamotors.cn
+2, teslamotors.com.cn
